@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "game_prep_lite"
+version = "1.0.0"
+name = "GamePrep Lite"
+tagline = "One-click Godot 4.7, UE 5.9, and Unity 6 asset auditor and prep"
+maintainer = "Parth Sarawagi <sarawagi716parth@gmail.com>"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+tags = ["Import-Export", "Mesh", "Pipeline"]
+website = "https://github.com/sarawagi716parth-del/game-prep-lite"
+
+[permissions]
+files = "Export .glb and .fbx meshes to a user-selected folder"
